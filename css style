@@ -1,0 +1,69 @@
+body{
+    background:#f2f2f2;
+    font-family:Arial, sans-serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:white;
+    width:420px;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+
+h1{
+    text-align:center;
+    letter-spacing:3px;
+}
+
+.desc{
+    text-align:center;
+    font-style:italic;
+    color:gray;
+    margin-bottom:25px;
+}
+
+h3{
+margin-top:15px;
+margin-bottom:3px;
+}
+
+hr{
+border:1px solid #3f8edb;
+margin:3px 0 8px 0;
+}
+
+ul, ol{
+    margin:0;
+    padding-left:20px;
+    line-height:28px;
+}
+
+a{
+    color:#3f8edb;
+    text-decoration:none;
+}
+
+.sosial{
+display:flex;
+justify-content:center;
+gap:80px;
+margin-top:15px;
+text-align:center;
+}
+
+.sosial div{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.sosial img{
+margin-bottom:5px;
+}
